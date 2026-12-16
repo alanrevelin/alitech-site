@@ -700,3 +700,6 @@ html{overflow-x:clip}.mq{transform:rotate(-.6deg)}
 .seog h3{font-size:1.15rem;margin:0 0 .4em}.seog p{margin:0;font-size:.97rem}
 .seog a{color:var(--brand);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:760px){.seog{grid-template-columns:1fr}}
+
+/* menu mobile: a camada escura fica abaixo do cabeçalho (que contém o menu) */
+.ov{z-index:39}

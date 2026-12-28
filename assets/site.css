@@ -703,3 +703,74 @@ html{overflow-x:clip}.mq{transform:rotate(-.6deg)}
 
 /* menu mobile: a camada escura fica abaixo do cabeçalho (que contém o menu) */
 .ov{z-index:39}
+
+/* ===================== REPAGINADA (dez/2026) ===================== */
+:root{--rad:22px}
+body{font-size:1.0625rem;line-height:1.65}
+section{padding:96px 0}
+.head{max-width:700px;margin-bottom:48px}
+.head h2{margin-bottom:.4em}
+.head p{font-size:1.1rem;color:var(--muted);max-width:56ch}
+.eyebrow{font-size:.9rem;letter-spacing:.01em}
+
+/* cabeçalho: pílula em vidro sobre qualquer fundo */
+header .wrap{background:rgba(8,22,51,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12)}
+.btn{border-radius:14px}
+.hbtn{border-radius:12px}
+
+/* hero da home: azul-marinho com brilho */
+.hero2{position:relative;margin-top:-78px;padding:150px 0 96px;color:#fff;background:
+  radial-gradient(900px 500px at 88% 18%,rgba(10,88,214,.55),transparent 60%),
+  radial-gradient(600px 380px at 8% 105%,rgba(255,197,61,.16),transparent 62%),
+  linear-gradient(180deg,#081633 0%,#0A1F4D 100%)}
+.hero2::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none}
+.hero2 .wrap{position:relative;grid-template-columns:1.1fr .9fr;gap:56px}
+.hero2 h1{color:#fff;font-size:clamp(2.3rem,5.2vw,3.9rem);max-width:15ch}
+.hero2 .eyebrow{color:var(--sun)}
+.hero2 .lead{color:#C9D6F2;font-size:1.15rem}
+.hero2 .btn{background:var(--sun);border-color:var(--sun);color:#081633}
+.hero2 .btn:hover{box-shadow:0 14px 30px -10px rgba(255,197,61,.55)}
+.hero2 .btn.ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.35)}
+.hero2 .btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.12)}
+.hero2 .tk{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff}
+.hero2 .h2v{transform:none;border-radius:32px;padding:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);box-shadow:0 50px 90px -40px rgba(0,0,0,.7)}
+.hero2 .h2v svg{border-radius:24px}
+@media (max-width:900px){.hero2{margin-top:-78px;padding:120px 0 64px}.hero2 .wrap{grid-template-columns:1fr;gap:36px}}
+
+/* faixa de marcas sob o hero */
+.trust{background:#fff;border-bottom:1px solid var(--line);padding:30px 0}
+.trust .wrap{display:flex;align-items:center;gap:36px}
+.trust p{margin:0;flex:0 0 210px;font-weight:650;color:var(--navy);font-size:.95rem;line-height:1.35}
+.trl{display:flex;flex:1;min-width:0;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.trl .brand{background:none;border:0;min-height:0;padding:0;border-radius:0}
+.trl .brand img{max-height:34px;max-width:120px;filter:grayscale(1) opacity(.7);transition:filter .2s}
+.trl .brand:hover img{filter:none}
+@media (max-width:900px){.trust .wrap{flex-direction:column;align-items:flex-start;gap:16px}.trust p{flex:none}.trl{justify-content:flex-start;gap:22px 30px}}
+
+/* faixa em movimento: reta e discreta */
+.mq{transform:none;margin:0;padding:14px 0;background:#0A1F4D;border-block:1px solid rgba(255,255,255,.08)}
+.mqt{font-size:1.05rem;font-weight:650;gap:40px;color:#DCE6FB}
+.mqt span{gap:40px}.mqt span::after{width:8px;height:8px}
+
+/* cartões: raios coerentes, bordas finas, sombra só no hover */
+.card,.box,details,.brand,.chip,.op,.seog article,.rc{border-radius:var(--rad)}
+.pst{border-radius:var(--rad)}
+.card,.op,.seog article{box-shadow:none}
+a.card:hover{transform:translateY(-3px);box-shadow:0 22px 40px -26px rgba(8,22,51,.45)}
+.rc .rart,.card .art svg{border-radius:16px}
+.cta{border-radius:28px}
+.cta h2{font-size:clamp(1.7rem,3.6vw,2.4rem)}
+
+/* seções alternadas com mais ritmo */
+section.alt{background:#EEF3FC}
+.dayband,.dk{padding-block:96px}
+
+/* rodapé */
+footer{padding:72px 0 28px}
+
+/* artigos: leitura mais confortável */
+.art{max-width:700px}.art p,.art li{font-size:1.1rem;line-height:1.75}
+.art h2{margin-top:2em;font-size:1.75rem}
+
+@media (max-width:760px){section{padding:64px 0}.head{margin-bottom:32px}.dayband,.dk{padding-block:64px}}
+@media (max-width:560px){.trl{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 18px;align-items:center}.trl .brand img{max-width:92px}}
